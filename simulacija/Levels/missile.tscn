@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dky5gc81lsd70"]
+
+[ext_resource type="PackedScene" uid="uid://da0q5rg0qxsgd" path="res://3DModels/RaketaIgla/source/iglas_sketchfab.glb" id="1_6hahr"]
+[ext_resource type="Script" uid="uid://dbr2llg6fyog2" path="res://scripts/missile.gd" id="1_guiy3"]
+
+[node name="Missile" type="Node3D" unique_id=1839282496]
+script = ExtResource("1_guiy3")
+
+[node name="IGS" parent="." unique_id=597383474 instance=ExtResource("1_6hahr")]
+
+[node name="cap_f" parent="IGS" index="0" unique_id=299419599]
+visible = false
+
+[node name="cap_r" parent="IGS" index="1" unique_id=1102120253]
+visible = false
+
+[node name="grip" parent="IGS" index="2" unique_id=1845676240]
+visible = false
+
+[node name="nip" parent="IGS" index="5" unique_id=665663402]
+visible = false
+
+[node name="sight" parent="IGS" index="6" unique_id=731081363]
+visible = false
+
+[node name="strap" parent="IGS" index="7" unique_id=1784820233]
+visible = false
+
+[node name="tube" parent="IGS" index="8" unique_id=1722612433]
+visible = false
+
+[editable path="IGS"]

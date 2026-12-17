@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bdqniubrg3h0h"]
 
-[ext_resource type="PackedScene" uid="uid://da0q5rg0qxsgd" path="res://3DModels/RaketaIgla/source/iglas_sketchfab.glb" id="1_g30v0"]
+[ext_resource type="PackedScene" uid="uid://dangi0ss25bra" path="res://Levels/launcher.tscn" id="1_g30v0"]
 
 [sub_resource type="GDScript" id="GDScript_pa6j6"]
 script/source = "extends CharacterBody3D
@@ -62,8 +62,8 @@ shape = SubResource("ConvexPolygonShape3D_ukqxg")
 
 [node name="Head" type="Node3D" parent="CharacterBody3D" unique_id=1614340951]
 
-[node name="IGS" parent="CharacterBody3D/Head" unique_id=281021855 instance=ExtResource("1_g30v0")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36196887, 1.2167751, 0)
+[node name="Launcher" parent="CharacterBody3D/Head" unique_id=1804954487 instance=ExtResource("1_g30v0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.362, 1.217, 0)
 
 [node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Head" unique_id=497049280]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3348212, 0)

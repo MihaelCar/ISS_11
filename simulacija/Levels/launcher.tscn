@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dangi0ss25bra"]
+
+[ext_resource type="Script" uid="uid://c0hy7hd8evsbp" path="res://scripts/launcher.gd" id="1_o4tdj"]
+[ext_resource type="PackedScene" uid="uid://da0q5rg0qxsgd" path="res://3DModels/RaketaIgla/source/iglas_sketchfab.glb" id="1_we7ip"]
+[ext_resource type="PackedScene" uid="uid://dky5gc81lsd70" path="res://Levels/missile.tscn" id="2_2kij2"]
+
+[node name="Launcher" type="Node3D" unique_id=1804954487]
+script = ExtResource("1_o4tdj")
+missile_scene = ExtResource("2_2kij2")
+
+[node name="IGS" parent="." unique_id=597383474 instance=ExtResource("1_we7ip")]
+
+[node name="ms_body" parent="IGS" index="3" unique_id=88623141]
+visible = false
+
+[node name="ms_fins" parent="IGS" index="4" unique_id=1011091429]
+visible = false
+
+[node name="tube" parent="IGS" index="8" unique_id=1722612433]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
+
+[node name="MissileSpawn" type="Marker3D" parent="." unique_id=1470196503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29035652, -0.002561152, -1.7206995)
+
+[editable path="IGS"]
