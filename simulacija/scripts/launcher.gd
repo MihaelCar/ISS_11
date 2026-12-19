@@ -22,7 +22,6 @@ func _process(_delta: float) -> void:
 	
 	if not reload_timer.is_stopped():
 		var progress = 1.0 - (reload_timer.time_left / reload_timer.wait_time)
-		print(progress)
 		reload_bar.value = progress
 
 
