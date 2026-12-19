@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://dky5gc81lsd70" path="res://Levels/missile.tscn" id="3_ks8n1"]
 [ext_resource type="PackedScene" uid="uid://byc4w7t3220w4" path="res://Levels/player_plane.tscn" id="3_pa6j6"]
 [ext_resource type="PackedScene" uid="uid://bdqniubrg3h0h" path="res://Levels/player_rocket.tscn" id="4_4dvsh"]
+[ext_resource type="Script" uid="uid://k5wreagsidtu" path="res://Levels/grid_container.gd" id="4_vqnaq"]
+[ext_resource type="Script" uid="uid://dy0j2mlkyvh2a" path="res://Levels/sub_viewport_container_2.gd" id="5_x5oxt"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_kh3w1"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -137,6 +139,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 mouse_filter = 2
 columns = 2
+script = ExtResource("4_vqnaq")
 
 [node name="SubViewportContainer" type="SubViewportContainer" parent="GridContainer" unique_id=1285021379]
 layout_mode = 2
@@ -158,6 +161,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 stretch = true
 mouse_target = true
+script = ExtResource("5_x5oxt")
 
 [node name="SubViewport" type="SubViewport" parent="GridContainer/SubViewportContainer2" unique_id=686521930]
 handle_input_locally = false
