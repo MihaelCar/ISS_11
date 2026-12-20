@@ -21,11 +21,11 @@ const H_SCALE := 8500.0
 @export var s_ref: float = 0.01267           # m^2
 @export var cn_alpha: float = 20.0
 @export var max_alpha_deg: float = 20.0
-@export var max_turn_rate_deg: float = 50.0  # stupnjeva/s
+@export var max_turn_rate_deg: float = 80.0  # stupnjeva/s
 @export var max_load_g: float = 40.0
 @export var max_flight_time: float = 60.0
 @export var ground_height: float = 0.0       # ispod ove visine raketa se uništava
-@export var time_scale: float = 0.05
+@export var time_scale: float = 0.1
 
 var vel := Vector3.ZERO
 var pitch := 0.0

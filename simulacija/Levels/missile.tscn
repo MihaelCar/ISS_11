@@ -3,6 +3,114 @@
 [ext_resource type="PackedScene" uid="uid://da0q5rg0qxsgd" path="res://3DModels/RaketaIgla/source/iglas_sketchfab.glb" id="1_6hahr"]
 [ext_resource type="Script" uid="uid://dbr2llg6fyog2" path="res://scripts/missile.gd" id="1_guiy3"]
 
+[sub_resource type="Gradient" id="Gradient_yrokk"]
+offsets = PackedFloat32Array(0, 0.5, 1)
+colors = PackedColorArray(0.8201052, 0.820096, 3.85046e-05, 1, 1, 0.540494, 0.2556666, 1, 0.55821025, 1.6725436e-06, 7.2196127e-07, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_guiy3"]
+gradient = SubResource("Gradient_yrokk")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_yihpr"]
+direction = Vector3(0, 0, 1)
+spread = 12.189
+initial_velocity_min = 5.0
+initial_velocity_max = 15.0
+color_ramp = SubResource("GradientTexture1D_guiy3")
+
+[sub_resource type="Gradient" id="Gradient_sb7s0"]
+offsets = PackedFloat32Array(0.06666667, 0.6121212)
+colors = PackedColorArray(1, 1, 1, 1, 0.24405202, 0.24405205, 0.24405202, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_s51sg"]
+gradient = SubResource("Gradient_sb7s0")
+fill = 1
+fill_from = Vector2(0.4857143, 0.46530613)
+fill_to = Vector2(0.7020408, 0.3102041)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mnucf"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = SubResource("GradientTexture2D_s51sg")
+billboard_mode = 3
+billboard_keep_scale = true
+
+[sub_resource type="QuadMesh" id="QuadMesh_i5ck4"]
+material = SubResource("StandardMaterial3D_mnucf")
+
+[sub_resource type="Gradient" id="Gradient_guiy3"]
+offsets = PackedFloat32Array(0, 0.45, 1)
+colors = PackedColorArray(0.6398765, 0.576439, 0.45036924, 1, 0.69135684, 0.6913568, 0.6913567, 1, 0.77254903, 0.77254903, 0.77254903, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_xlsxq"]
+gradient = SubResource("Gradient_guiy3")
+width = 255
+
+[sub_resource type="Curve" id="Curve_guiy3"]
+_limits = [0.0, 2.5044646, 0.0, 1.0]
+_data = [Vector2(0.028497413, 0.79382586), 0.0, 0.0, 0, 0, Vector2(1, 1.5317485), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_tjccc"]
+curve = SubResource("Curve_guiy3")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_mnucf"]
+angle_min = -179.99998
+angle_max = 180.00002
+direction = Vector3(0, 0, 1)
+spread = 20.0
+initial_velocity_min = 1.0
+initial_velocity_max = 3.0
+angular_velocity_min = -30.000015
+angular_velocity_max = 29.999983
+gravity = Vector3(0, 0, 0)
+radial_accel_min = -2.2351742e-06
+radial_accel_max = -2.2351742e-06
+damping_min = 2.0
+damping_max = 4.0
+scale_curve = SubResource("CurveTexture_tjccc")
+color_ramp = SubResource("GradientTexture1D_xlsxq")
+
+[sub_resource type="Gradient" id="Gradient_s51sg"]
+offsets = PackedFloat32Array(0.25454545, 0.77575755)
+colors = PackedColorArray(1, 1, 1, 1, 0.69135684, 0.6913568, 0.6913567, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_3hs2w"]
+gradient = SubResource("Gradient_s51sg")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Gradient" id="Gradient_mnucf"]
+offsets = PackedFloat32Array(0, 0.45454547, 1)
+colors = PackedColorArray(0.7112967, 0.7112965, 0.71129656, 1, 0.7953939, 0.79539394, 0.7953939, 1, 1, 1, 1, 0)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_mnucf"]
+frequency = 0.0122
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8c7ry"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_mnucf")
+color_ramp = SubResource("Gradient_mnucf")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ff73b"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_texture = SubResource("GradientTexture2D_3hs2w")
+detail_enabled = true
+detail_blend_mode = 3
+detail_albedo = SubResource("NoiseTexture2D_8c7ry")
+billboard_mode = 3
+billboard_keep_scale = true
+distance_fade_mode = 1
+distance_fade_min_distance = 1.5
+
+[sub_resource type="QuadMesh" id="QuadMesh_yrokk"]
+material = SubResource("StandardMaterial3D_ff73b")
+
 [node name="Missile" type="Node3D" unique_id=1839282496]
 script = ExtResource("1_guiy3")
 
@@ -28,5 +136,23 @@ visible = false
 
 [node name="tube" parent="IGS" index="8" unique_id=1893794166]
 visible = false
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="IGS" unique_id=1190340628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23944533, 0, 0.7296637)
+amount = 15
+lifetime = 0.05
+draw_order = 2
+process_material = SubResource("ParticleProcessMaterial_yihpr")
+draw_pass_1 = SubResource("QuadMesh_i5ck4")
+
+[node name="GPUParticles3D2" type="GPUParticles3D" parent="IGS" unique_id=1375503058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2551356, -0.007288903, 0.8222221)
+amount = 150
+lifetime = 3.0
+visibility_aabb = AABB(-2, -2, -1, 4, 4, 4)
+draw_order = 2
+transform_align = 2
+process_material = SubResource("ParticleProcessMaterial_mnucf")
+draw_pass_1 = SubResource("QuadMesh_yrokk")
 
 [editable path="IGS"]

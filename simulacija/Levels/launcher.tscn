@@ -10,13 +10,13 @@ missile_scene = ExtResource("2_2kij2")
 
 [node name="IGS" parent="." unique_id=597383474 instance=ExtResource("1_we7ip")]
 
-[node name="ms_body" parent="IGS" index="3" unique_id=88623141]
+[node name="ms_body" parent="IGS" index="3" unique_id=1845909271]
 visible = false
 
-[node name="ms_fins" parent="IGS" index="4" unique_id=1011091429]
+[node name="ms_fins" parent="IGS" index="4" unique_id=1037278114]
 visible = false
 
-[node name="tube" parent="IGS" index="8" unique_id=1722612433]
+[node name="tube" parent="IGS" index="8" unique_id=1893794166]
 transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, 0, 0)
 
 [node name="MissileSpawn" type="Marker3D" parent="." unique_id=1470196503]
