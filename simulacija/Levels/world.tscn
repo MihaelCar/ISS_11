@@ -152,7 +152,7 @@ size = Vector2i(958, 1080)
 render_target_update_mode = 4
 
 [node name="PlayerPlane" parent="GridContainer/SubViewportContainer/SubViewport" unique_id=1048628419 instance=ExtResource("3_pa6j6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.653397, 31.580547, 0.8686447)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.345856, 4.5542526, 0.8686447)
 
 [node name="SubViewportContainer2" type="SubViewportContainer" parent="GridContainer" unique_id=1587766751]
 layout_mode = 2

@@ -8,25 +8,25 @@ script = ExtResource("1_guiy3")
 
 [node name="IGS" parent="." unique_id=597383474 instance=ExtResource("1_6hahr")]
 
-[node name="cap_f" parent="IGS" index="0" unique_id=299419599]
+[node name="cap_f" parent="IGS" index="0" unique_id=1553213666]
 visible = false
 
-[node name="cap_r" parent="IGS" index="1" unique_id=1102120253]
+[node name="cap_r" parent="IGS" index="1" unique_id=1479206554]
 visible = false
 
-[node name="grip" parent="IGS" index="2" unique_id=1845676240]
+[node name="grip" parent="IGS" index="2" unique_id=1855535678]
 visible = false
 
-[node name="nip" parent="IGS" index="5" unique_id=665663402]
+[node name="nip" parent="IGS" index="5" unique_id=1419793791]
 visible = false
 
-[node name="sight" parent="IGS" index="6" unique_id=731081363]
+[node name="sight" parent="IGS" index="6" unique_id=932933672]
 visible = false
 
-[node name="strap" parent="IGS" index="7" unique_id=1784820233]
+[node name="strap" parent="IGS" index="7" unique_id=342986051]
 visible = false
 
-[node name="tube" parent="IGS" index="8" unique_id=1722612433]
+[node name="tube" parent="IGS" index="8" unique_id=1893794166]
 visible = false
 
 [editable path="IGS"]
